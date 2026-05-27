@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: '', // Handled by Vite proxy in development
+  baseURL: import.meta.env.VITE_API_URL || '', // Points to the backend API in production
   headers: {
     'Content-Type': 'application/json'
   }
