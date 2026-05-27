@@ -1,0 +1,18 @@
+# Dependency directories
+node_modules/
+
+# Build outputs
+dist/
+build/
+server/dist/
+
+# Environmental credentials
+.env
+.env.local
+.env.*.local
+
+# Databases and locks
+db.json
+package-lock.json
+*.log
+.DS_Store
